@@ -122,3 +122,35 @@ form.panel{max-width:720px}
 .card .btn{align-self:flex-start}
 @media (max-width:600px){td .btn{padding:8px 10px}.card h3{font-size:20px}}
 @media print{header.site,footer.site,.demo-banner,nav.toolbar,.actions,form{display:none}}
+
+/* Продающий редизайн (04.12.2026): цвета и логотип без изменений */
+.hero{position:relative;overflow:hidden;padding:88px 0 56px}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.06)}
+.hero h1{font-size:clamp(30px,5.4vw,52px)}
+.hero .wrap{position:relative;z-index:1}
+.btn{transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,107,243,.3)}
+.btn.light{background:#fff;color:var(--navy)}
+.btn.light:hover{box-shadow:0 6px 16px rgba(4,44,95,.25)}
+.trust{list-style:none;margin:36px 0 0;padding:20px 0 0;border-top:1px solid rgba(255,255,255,.22);display:flex;flex-wrap:wrap;gap:10px 28px;color:#dbe8fb;font-size:15px}
+.trust li::before{content:"\2713";color:#8fc0ff;font-weight:700;margin-right:8px}
+a.cta-head{margin-left:auto;padding:9px 16px;font-size:15px;white-space:nowrap}
+section.how{background:#fff;border-bottom:1px solid var(--line)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.steps li{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:8px}
+.steps h3{margin:0;color:var(--navy);font-size:20px}
+.steps p{margin:0;color:var(--muted)}
+.steps .n{width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.card{transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(4,44,95,.1);border-color:#b9d3f7}
+.cta-band{background:linear-gradient(135deg,var(--navy) 55%,var(--blue));color:#fff;padding:48px 0;margin-top:24px}
+.cta-band .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.cta-band h2{color:#fff;margin:0 0 6px}
+.cta-band p{margin:0;max-width:560px;color:#dbe8fb}
+.cta-band .actions{margin:0}
+.request-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:var(--r);padding:24px;margin:0 0 32px;max-width:720px}
+.request-card h2{margin-top:0}
+@media (max-width:1000px){a.cta-head{margin-left:auto}details.menu{margin-left:0}}
+@media (max-width:520px){a.cta-head{padding:7px 10px;font-size:14px}.hero{padding:52px 0 36px}}
+
+@media (min-width:1001px) and (max-width:1200px){nav.main a{padding:8px 8px;font-size:14px}.brand img{height:34px}}

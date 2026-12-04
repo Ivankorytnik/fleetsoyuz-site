@@ -4,8 +4,8 @@
   "mode": "preview",
   "base_url": "https://preview.fleetsoyuz.invalid",
   "source": {
-    "commit": "af2b6193bfdd04dd48ade88606264d9406975148",
-    "tree_dirty": false
+    "commit": "bded37fef969c1d910e3d28e1019f1a0d9268ac9",
+    "tree_dirty": true
   },
   "pages": [
     "/",
