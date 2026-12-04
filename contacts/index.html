@@ -19,6 +19,8 @@
 <link rel="icon" href="/fleetsoyuz-site/static/brand/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/fleetsoyuz-site/static/brand/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="/fleetsoyuz-site/static/css/fleet.css">
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; script-src 'self'; object-src 'none'; base-uri 'none'">
+<script src="/fleetsoyuz-site/static/js/demo-feedback.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">К содержимому</a>
@@ -28,7 +30,7 @@
   <nav class="main" aria-label="Основное меню"><ul>
     <li><a href="/fleetsoyuz-site/">Главная</a></li><li><a href="/fleetsoyuz-site/products/">Продукты</a></li><li><a href="/fleetsoyuz-site/manufacturers/">Производителям</a></li><li><a href="/fleetsoyuz-site/fleets/">Автопаркам</a></li><li><a href="/fleetsoyuz-site/research/">Исследования</a></li><li><a href="/fleetsoyuz-site/reports/">Демо-отчёты</a></li><li><a href="/fleetsoyuz-site/about/">О платформе</a></li><li><a href="/fleetsoyuz-site/contacts/">Контакты</a></li>
   </ul></nav>
-  <a class="btn cta-head" href="/fleetsoyuz-site/contacts/">Связаться</a>
+  <a class="btn cta-head" href="/fleetsoyuz-site/contacts/#request">Оставить заявку</a>
   <details class="menu"><summary>Меню</summary><ul>
     <li><a href="/fleetsoyuz-site/">Главная</a></li><li><a href="/fleetsoyuz-site/products/">Продукты</a></li><li><a href="/fleetsoyuz-site/manufacturers/">Производителям</a></li><li><a href="/fleetsoyuz-site/fleets/">Автопаркам</a></li><li><a href="/fleetsoyuz-site/research/">Исследования</a></li><li><a href="/fleetsoyuz-site/reports/">Демо-отчёты</a></li><li><a href="/fleetsoyuz-site/about/">О платформе</a></li><li><a href="/fleetsoyuz-site/contacts/">Контакты</a></li>
     
@@ -38,22 +40,29 @@
 <main id="content"><section class="block"><div class="wrap">
   <h1 class="page-title">Контакты и правовые сведения</h1>
   <section class="request-card" id="request">
-    <h2>Написать Ивану</h2>
-    <p>Выберите, с чем помочь. Готовое ТЗ не нужно: хватит пары строк. Кнопка откроет черновик письма в вашей почте. Сайт сам ничего не отправляет.</p>
-    <div class="actions">
-      <a class="btn dark" href="mailto:rezkor@mail.ru?subject=FleetSoyuz%3A%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%98%D0%B2%D0%B0%D0%BD!%0A%0A%D0%9C%D0%BE%D0%B9%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%3A%20">Задать вопрос</a>
-      <a class="btn" href="mailto:rezkor@mail.ru?subject=FleetSoyuz%3A%20%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%98%D0%B2%D0%B0%D0%BD!%0A%0A%D0%A5%D0%BE%D1%82%D0%B8%D0%BC%20%D0%B8%D0%B7%D1%83%D1%87%D0%B8%D1%82%D1%8C%3A%20%0A%D0%9A%D0%B0%D0%BA%D0%BE%D0%B5%20%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8C%3A%20">Обсудить исследование</a>
-      <a class="btn" href="mailto:rezkor@mail.ru?subject=FleetSoyuz%3A%20%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D0%BD%D0%B8%D1%8F&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%98%D0%B2%D0%B0%D0%BD!%0A%0A%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%20%D1%85%D0%BE%D1%82%D0%B8%D0%BC%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C%3A%20%0A%D0%A7%D1%82%D0%BE%20%D1%85%D0%BE%D1%82%D0%B8%D0%BC%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%3A%20">Обсудить испытания</a>
-    </div>
-    
+    <h2>Оставить заявку</h2>
+    <p id="demo-feedback-note">Только вымышленные данные. Тестовая заявка появится ниже в этой вкладке, но не отправится на сервер, в почту или в CRM.</p>
+    <noscript><p>Для проверки формы нужно включить JavaScript.</p></noscript>
+    <form id="demo-feedback" aria-describedby="demo-feedback-note" autocomplete="off">
+      <fieldset id="demo-fields" disabled style="border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+        <legend class="sr-only">Данные тестовой заявки</legend>
+        <label style="display:grid;gap:4px">Фамилия <input id="demo-last" type="text" required maxlength="80"></label>
+        <label style="display:grid;gap:4px">Имя <input id="demo-first" type="text" required maxlength="80"></label>
+        <label style="display:grid;gap:4px">Отчество (если есть) <input id="demo-middle" type="text" maxlength="80"></label>
+        <label style="display:grid;gap:4px">Телефон <input id="demo-phone" type="tel" required maxlength="30" aria-describedby="demo-feedback-note"></label>
+        <label style="display:grid;gap:4px;grid-column:1/-1">Компания <input id="demo-company" type="text" required maxlength="120"></label>
+        <label style="display:grid;gap:4px;grid-column:1/-1">Коротко напишите, с чем помочь
+          <textarea id="demo-message" required rows="4" maxlength="1000" placeholder="Например, хотим проверить ресурс шин в городском таксопарке"></textarea>
+        </label>
+        <div class="actions" style="grid-column:1/-1">
+          <button type="submit" class="btn dark">Отправить тестовую заявку</button>
+          <button type="button" class="btn ghost" id="demo-fill">Заполнить примером</button>
+        </div>
+      </fieldset>
+    </form>
+    <p id="demo-feedback-status" role="status" aria-live="polite"></p>
+    <details id="demo-receipt" hidden><summary>Посмотреть, что принято в демо</summary><dl id="demo-receipt-details"></dl></details>
   </section>
-  <h2>Контакты</h2>
-  <ul class="contact-list">
-    <li><b>Telegram</b><span>@Iv_kory</span></li>
-    <li><b>Email</b><a href="mailto:rezkor@mail.ru">rezkor@mail.ru</a></li>
-    <li><b>Локация</b><span>Москва</span></li>
-  </ul>
-  <p>Корпоративный адрес: <a href="mailto:rezkor@mail.ru">rezkor@mail.ru</a></p>
   
   <h2 style="margin-top:32px">Оператор сайта</h2>
   <p>Сведения об операторе сайта будут опубликованы до запуска.</p>
@@ -61,7 +70,7 @@
   <ul class="check">
     <li>Сайт демонстрационный. Все отчёты, цифры, компании, автомобили и люди на сайте полностью синтетические и не являются результатами исследований.</li>
     <li>Материалы сайта не являются публичной офертой. Цены определяются индивидуальным предложением.</li>
-    <li>Сайт не собирает персональные данные: нет форм со сбором данных, входа, cookies, счётчиков посещений и сторонних скриптов.</li>
+    <li>Сайт не собирает персональные данные: тестовая форма работает только в текущей вкладке; нет входа, cookies, счётчиков и сторонних скриптов.</li>
     <li>Описанные функции, которые ещё не запущены, отмечены этапом доступности. Сигналы FleetSignal не являются диагнозом, испытания FleetLab не являются сертификацией.</li>  </ul>
 </div></section></main>
 <footer class="site"><div class="wrap">
@@ -74,6 +83,12 @@
     <li><a href="/fleetsoyuz-site/about/">О платформе</a></li>
     <li><a href="/fleetsoyuz-site/contacts/">Контакты и правовые сведения</a></li>
   </ul>
-  </div></footer>
+  <h2>Связаться</h2>
+<ul class="contact-list">
+    <li><b>Telegram</b><a href="https://t.me/Iv_kory">@Iv_kory</a></li>
+    <li><b>Email</b><a href="mailto:rezkor@mail.ru">rezkor@mail.ru</a></li>
+    <li><b>Локация</b><span>Москва</span></li>
+  </ul>
+</div></footer>
 </body>
 </html>

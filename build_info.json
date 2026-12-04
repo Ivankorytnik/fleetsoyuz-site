@@ -37,13 +37,14 @@
     "/reports/ai-proposal-fixture/"
   ],
   "assets": [
-    "static/css/fleet.css",
-    "static/brand/logo-640.png",
-    "static/brand/favicon.ico",
-    "static/brand/favicon-32.png",
+    "static/brand/apple-touch-icon.png",
     "static/brand/favicon-192.png",
+    "static/brand/favicon-32.png",
     "static/brand/favicon-512.png",
-    "static/brand/apple-touch-icon.png"
+    "static/brand/favicon.ico",
+    "static/brand/logo-640.png",
+    "static/css/fleet.css",
+    "static/js/demo-feedback.js"
   ],
   "synthetic_products": 7,
   "synthetic_studies": 4,
@@ -54,5 +55,6 @@
       "index.html",
       "contacts/index.html"
     ]
-  }
+  },
+  "demo_feedback": "browser-only; no network, storage or delivery"
 }
