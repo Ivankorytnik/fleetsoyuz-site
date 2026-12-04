@@ -21,6 +21,16 @@
 <link rel="stylesheet" href="/fleetsoyuz-site/static/css/fleet.css?v=compact-fit">
 <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; script-src 'self'; object-src 'none'; base-uri 'none'">
 <script src="/fleetsoyuz-site/static/js/demo-feedback.js" defer></script>
+<style id="conversion-preview">
+
+section.block.conversion-contact-page{padding-top:22px}
+#request.conversion-request{scroll-margin-top:100px;padding-top:16px}
+#request.conversion-request h2{margin:0 0 6px}
+#request .conversion-note{font-size:13px;margin:6px 0 14px}
+#request .conversion-brief{margin:0;color:var(--body);font-size:15px}
+#request .conversion-actions .btn{min-height:44px}
+#request .conversion-real{margin:12px 0 0;font-size:14px}
+</style>
 </head>
 <body>
 <a class="skip" href="#content">К содержимому</a>
@@ -37,11 +47,11 @@
   </ul></details>
   
 </div></header>
-<main id="content"><section class="block"><div class="wrap">
-  <h1 class="page-title">Контакты и правовые сведения</h1>
-  <section class="request-card" id="request">
+<main id="content"><section class="block conversion-contact-page"><div class="wrap">
+  <h1 class="sr-only">Контакты и правовые сведения</h1>
+  <section class="request-card conversion-request" id="request">
     <h2>Оставить заявку</h2>
-    <p id="demo-feedback-note">Только вымышленные данные. Тестовая заявка появится ниже в этой вкладке, но не отправится на сервер, в почту или в CRM.</p>
+    <p class="conversion-brief">Напишите в двух словах, какой продукт или идею хотите проверить. Готовое ТЗ не нужно.</p><p class="conversion-note" id="demo-feedback-note"><strong>Это демо.</strong> Используйте вымышленные данные. Форма покажет подтверждение здесь, но никуда его не отправит.</p>
     <noscript><p>Для проверки формы нужно включить JavaScript.</p></noscript>
     <form id="demo-feedback" aria-describedby="demo-feedback-note" autocomplete="off">
       <fieldset id="demo-fields" disabled style="border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
@@ -52,9 +62,9 @@
         <label style="display:grid;gap:4px">Телефон <input id="demo-phone" type="tel" required maxlength="30" aria-describedby="demo-feedback-note"></label>
         <label style="display:grid;gap:4px;grid-column:1/-1">Компания <input id="demo-company" type="text" required maxlength="120"></label>
         <label style="display:grid;gap:4px;grid-column:1/-1">Коротко напишите, с чем помочь
-          <textarea id="demo-message" required rows="4" maxlength="1000" placeholder="Например, хотим проверить ресурс шин в городском таксопарке"></textarea>
+          <textarea id="demo-message" required rows="4" maxlength="1000" placeholder="Например, хотим сравнить износ двух моделей допущенных шин в городском парке"></textarea>
         </label>
-        <div class="actions" style="grid-column:1/-1">
+        <div class="actions conversion-actions" style="grid-column:1/-1">
           <button type="submit" class="btn dark">Отправить тестовую заявку</button>
           <button type="button" class="btn ghost" id="demo-fill">Заполнить примером</button>
         </div>
@@ -62,13 +72,14 @@
     </form>
     <p id="demo-feedback-status" role="status" aria-live="polite"></p>
     <details id="demo-receipt" hidden><summary>Посмотреть, что принято в демо</summary><dl id="demo-receipt-details"></dl></details>
+    <p class="conversion-real">Есть реальная задача? <a href="#contact-direct">Контакты Ивана внизу страницы</a>.</p>
   </section>
   
   <h2 style="margin-top:32px">Оператор сайта</h2>
   <p>Сведения об операторе сайта будут опубликованы до запуска.</p>
   <h2 style="margin-top:32px">Правовые сведения</h2>
   <ul class="check">
-    <li>Сайт демонстрационный. Все отчёты, цифры, компании, автомобили и люди на сайте полностью синтетические и не являются результатами исследований.</li>
+    <li>Сайт демонстрационный. Отчёты и примеры заявок используют синтетические данные и не являются результатами исследований.</li>
     <li>Материалы сайта не являются публичной офертой. Цены определяются индивидуальным предложением.</li>
     <li>Сайт не собирает персональные данные: тестовая форма работает только в текущей вкладке; нет входа, cookies, счётчиков и сторонних скриптов.</li>
     <li>Описанные функции, которые ещё не запущены, отмечены этапом доступности. Сигналы FleetSignal не являются диагнозом, испытания FleetLab не являются сертификацией.</li>  </ul>
@@ -83,7 +94,7 @@
     <li><a href="/fleetsoyuz-site/about/">О платформе</a></li>
     <li><a href="/fleetsoyuz-site/contacts/">Контакты и правовые сведения</a></li>
   </ul>
-  <h2>Связаться</h2>
+  <h2 id="contact-direct">Связаться</h2>
 <ul class="contact-list">
     <li><b>Telegram</b><a href="https://t.me/Iv_kory">@Iv_kory</a></li>
     <li><b>Email</b><a href="mailto:rezkor@mail.ru">rezkor@mail.ru</a></li>

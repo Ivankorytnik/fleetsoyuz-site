@@ -41,6 +41,25 @@ section.block.how .steps p{font-size:14px}
 .home-step-no{font-variant-numeric:tabular-nums;color:var(--blue)}
 @media(max-width:600px){section.block.founder{padding:16px 0}section.block.how{padding:20px 0}}
 </style>
+<style id="conversion-preview">
+
+.conversion-grid .conversion-product{display:flex;flex-direction:column;min-width:0}
+.conversion-grid .conversion-product h3 span{display:block;font-size:.78em;line-height:1.2}
+.conversion-grid .conversion-product p{margin-bottom:8px;line-height:1.35}
+.conversion-grid .conversion-product .more{margin-top:auto;align-self:flex-start;padding:6px 0}
+.conversion-grid .conversion-product[id]{scroll-margin-top:100px}
+.conversion-grid .conversion-cta{margin:12px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.conversion-grid .conversion-cta p{margin:0}
+
+.hero.hero-compact .conversion-note{margin:8px auto 0;font-size:13px;color:var(--body)}
+.hero.hero-compact .conversion-note a{font-weight:600}
+section.block.home-products{padding-top:16px}
+@media (max-width:600px){
+ .hero.hero-compact .actions .btn.light{flex:1 1 100%;text-align:center}
+ .hero.hero-compact .actions .conversion-secondary{flex:0 1 auto;padding:4px 0}
+ .hero.hero-compact .conversion-note{margin-inline:0}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#content">К содержимому</a>
@@ -60,54 +79,21 @@ section.block.how .steps p{font-size:14px}
 <main id="content">
 <section class="hero hero-compact"><div class="wrap">
   <h1>Испытания, исследования и реклама в автопарках</h1>
-  <p>Помогаем производителям и брендам проверить продукт, изучить спрос или провести рекламный пилот с автопарками.</p>
-  <div class="actions"><a class="btn light" href="/fleetsoyuz-site/contacts/#request">Оставить заявку</a><a class="btn ghost" href="/fleetsoyuz-site/reports/">Посмотреть пример отчёта</a></div>
+  <p>Проверьте продукт, спрос или рекламный формат в реальных автопарках. Подберём площадку под задачу, согласуем условия и покажем в отчёте, что сработало.</p>
+  <div class="actions"><a class="btn light" href="/fleetsoyuz-site/contacts/#request">Оставить заявку</a><a class="conversion-secondary" href="/fleetsoyuz-site/reports/">Посмотреть пример отчёта</a></div>
+  <p class="conversion-note">Готовое ТЗ не нужно. <a href="#taxi-network">Посмотреть, с какими парками я на связи</a></p>
 </div></section>
-<section class="block home-products" id="products"><div class="wrap">
-  <h2>Семь продуктов</h2>
-  <div class="grid"><article class="card">
-  <h3>FleetResearch <span style="display:block;font-size:.78em;line-height:1.2">(Исследования рынка)</span></h3>
-  <p>Исследования рынка коммерческих автопарков России</p>
-  <a class="more" href="/fleetsoyuz-site/products/fleetresearch/">Подробнее</a>
-</article>
-<article class="card">
-  <h3>FleetLab <span style="display:block;font-size:.78em;line-height:1.2">(Испытания в автопарках)</span></h3>
-  <p>Эксплуатационные испытания в реальных парках</p>
-  <a class="more" href="/fleetsoyuz-site/products/fleetlab/">Подробнее</a>
-</article>
-<article class="card">
-  <h3>FleetExpert <span style="display:block;font-size:.78em;line-height:1.2">(Экспертные интервью)</span></h3>
-  <p>Экспертная сеть руководителей автопарков</p>
-  <a class="more" href="/fleetsoyuz-site/products/fleetexpert/">Подробнее</a>
-</article>
-<article class="card">
-  <h3>FleetPilot <span style="display:block;font-size:.78em;line-height:1.2">(Пилоты с автопарками)</span></h3>
-  <p>Пилотные проекты производителей с автопарками</p>
-  <a class="more" href="/fleetsoyuz-site/products/fleetpilot/">Подробнее</a>
-</article>
-<article class="card">
-  <h3>FleetSignal <span style="display:block;font-size:.78em;line-height:1.2">(Повторяющиеся неисправности)</span></h3>
-  <p>Выявление системных неисправностей</p>
-  <a class="more" href="/fleetsoyuz-site/products/fleetsignal/">Подробнее</a>
-</article>
-<article class="card">
-  <h3>FleetBenchmark <span style="display:block;font-size:.78em;line-height:1.2">(Сравнение затрат)</span></h3>
-  <p>Сравнение стоимости эксплуатации</p>
-  <a class="more" href="/fleetsoyuz-site/products/fleetbenchmark/">Подробнее</a>
-</article>
-<article class="card">
-  <h3>FleetAI <span style="display:block;font-size:.78em;line-height:1.2">(Автоматизация процессов)</span></h3>
-  <p>Автоматизация процессов агентами</p>
-  <a class="more" href="/fleetsoyuz-site/products/fleetai/">Подробнее</a>
-</article>
-</div>
-</div></section>
-<section class="block" id="advertising"><div class="wrap">
-  <article class="card">
-    <h2>Реклама на автомобилях и в салонах</h2>
-    <p>FleetMedia: подберём формат пилота под ваш город и задачу. Например, размещение на кузове или на подголовниках, с подтверждением размещения и отчётом по согласованным показателям.</p>
-    <a class="more" href="/fleetsoyuz-site/fleetmedia/">Подробнее о рекламе</a>
-  </article>
+<section class="block home-products conversion-grid" id="products"><div class="wrap">
+  <h2>Выберите, что хотите проверить</h2>
+  <div class="grid"><article class="card conversion-product"><h3>FleetResearch <span>(Исследования рынка)</span></h3><p>Узнайте, почему парки выбирают ваш продукт или конкурента. На руки: причины и рекомендации.</p><a class="more" aria-label="Подробнее о FleetResearch" href="/fleetsoyuz-site/products/fleetresearch/">Подробнее</a></article>
+<article class="card conversion-product"><h3>FleetLab <span>(Испытания в автопарках)</span></h3><p>Посмотрите, как продукт работает в эксплуатации. На руки: замеры и выводы.</p><a class="more" aria-label="Подробнее о FleetLab" href="/fleetsoyuz-site/products/fleetlab/">Подробнее</a></article>
+<article class="card conversion-product"><h3>FleetExpert <span>(Экспертные интервью)</span></h3><p>Услышьте мнение тех, кто закупает и обслуживает машины. На руки: аргументы и возражения.</p><a class="more" aria-label="Подробнее о FleetExpert" href="/fleetsoyuz-site/products/fleetexpert/">Подробнее</a></article>
+<article class="card conversion-product"><h3>FleetPilot <span>(Пилотное внедрение)</span></h3><p>Проверьте, приживётся ли решение в парке. На руки: вывод, стоит ли расширять пилот.</p><a class="more" aria-label="Подробнее о FleetPilot" href="/fleetsoyuz-site/products/fleetpilot/">Подробнее</a></article>
+<article class="card conversion-product"><h3>FleetSignal <span>(Повторяющиеся проблемы)</span></h3><p>Обсудите, какие жалобы проверять в первую очередь. Не диагностика и не готовый мониторинг.</p><a class="more" aria-label="Подробнее о FleetSignal" href="/fleetsoyuz-site/products/fleetsignal/">Подробнее</a></article>
+<article class="card conversion-product"><h3>FleetBenchmark <span>(Сравнение затрат)</span></h3><p>Сравните варианты по стоимости километра или смены. На руки: таблица и объяснение разницы.</p><a class="more" aria-label="Подробнее о FleetBenchmark" href="/fleetsoyuz-site/products/fleetbenchmark/">Подробнее</a></article>
+<article class="card conversion-product"><h3>FleetAI <span>(Пилот автоматизации)</span></h3><p>Обсудите проверку одной ручной операции на тестовых данных. Без подключения рабочих систем.</p><a class="more" aria-label="Подробнее о FleetAI" href="/fleetsoyuz-site/products/fleetai/">Подробнее</a></article>
+<article class="card conversion-product" id="advertising"><h3>FleetMedia <span>(Реклама в автопарках)</span></h3><p>Проверьте рекламу на кузове или в салоне. На руки: подтверждение размещения и отчёт по пилоту.</p><a class="more" aria-label="Подробнее о FleetMedia" href="/fleetsoyuz-site/fleetmedia/">Подробнее</a></article></div>
+  <div class="conversion-cta"><p>Не знаете, с какого формата начать?</p><a class="btn dark" href="/fleetsoyuz-site/contacts/#request">Оставить заявку</a></div>
 </div></section>
 <section class="block how"><div class="wrap">
   <span class="eyebrow">Как это работает</span><h2>От вопроса до отчёта в три шага</h2>  <ol class="steps">
