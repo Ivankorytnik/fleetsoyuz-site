@@ -47,5 +47,12 @@
   ],
   "synthetic_products": 7,
   "synthetic_studies": 4,
-  "all_data_synthetic": true
+  "all_data_synthetic": true,
+  "preview_update": {
+    "source_commit": "ca1fa710c5bfb04b25608247cbad8b610cf6df3c",
+    "files": [
+      "index.html",
+      "contacts/index.html"
+    ]
+  }
 }
