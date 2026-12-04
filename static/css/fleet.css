@@ -229,3 +229,30 @@ footer.site h2,footer.site .contact-list b{color:#f4f8ff}
 .taxi-network-tile img{display:block;width:144px;max-width:100%;height:auto}
 footer.site h2,footer.site .contact-list b,footer.site .contact-list a,footer.site .contact-list span{color:#f4f8ff}
 footer.site .contact-list a{text-decoration:underline}
+
+/* Compact home founder section and one-line desktop navigation. */
+section.block.founder{padding:30px 0}
+.founder .eyebrow{margin-bottom:6px}
+.founder h2{margin:0 0 8px}
+.founder p{margin:0 0 8px}
+.founder p:last-child{margin:0;font-size:13px}
+.founder .stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:16px 0 12px}
+.founder .stat{padding:9px 0 4px}
+.founder .stat b{font-size:clamp(28px,3vw,42px);line-height:1.04}
+.founder .stat span{font-size:13px;line-height:1.3}
+@media (max-width:640px){section.block.founder{padding:24px 0}.founder .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}}
+@media (min-width:1080px){
+  header.site .bar{max-width:1380px;gap:12px;min-height:64px;padding-inline:16px}
+  header.site .brand,header.site .cta-head{flex:0 0 auto}
+  header.site .brand img{width:136px;height:auto}
+  nav.main ul{flex-wrap:nowrap;gap:0}
+  nav.main a{white-space:nowrap;letter-spacing:0;padding:9px 6px}
+  a.cta-head{padding:9px 12px}
+}
+@media (min-width:1001px) and (max-width:1079px){
+  nav.main{display:none}
+  details.menu{display:block;position:relative}
+  details.menu summary{cursor:pointer;list-style:none;padding:8px 12px;border:1px solid var(--navy);border-radius:8px;color:var(--navy)}
+  details.menu ul{position:absolute;right:0;top:44px;background:white;border:1px solid var(--line);box-shadow:0 8px 24px rgba(4,44,95,.15);list-style:none;margin:0;padding:8px;border-radius:10px;min-width:200px}
+  details.menu a{color:var(--navy);display:block;padding:10px 12px;text-decoration:none}
+}
