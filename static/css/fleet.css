@@ -199,3 +199,5 @@ section.block.home-products{padding:22px 0 28px}
 @media (max-width:840px){.home-products .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){#request.request-card:has(#demo-feedback){width:100%;max-width:560px}}
 @media (max-width:460px){.hero.hero-compact{padding-top:18px}.home-products .card{padding:10px}.home-products .card p{font-size:13px}}
+@media (min-width:800px){.hero.hero-compact h1{white-space:nowrap;max-width:none;font-size:clamp(25px,3.55vw,45px);text-wrap:nowrap}}
+footer.site h2,footer.site .contact-list b{color:#f4f8ff}
