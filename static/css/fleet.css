@@ -216,3 +216,16 @@ footer.site h2,footer.site .contact-list b{color:#f4f8ff}
 @media (min-width:360px) and (max-width:759px){.taxi-network-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.taxi-network-top>li:nth-child(n+7){display:none}.taxi-network-more>li:nth-child(n+7){display:list-item}}
 @media (max-width:359px){.taxi-network-grid{grid-template-columns:1fr}.taxi-network-top>li:nth-child(n+4){display:none}.taxi-network-more>li:nth-child(n+4){display:list-item}}
 @media (max-width:600px){.hero-geography ul{justify-content:flex-start}.hero.hero-compact .hero-geography p{margin-inline:0}}
+
+.city-directory .actions{align-items:center;margin-bottom:20px}
+.city-directory h2{margin-top:30px}
+.city-directory th[scope="row"]{text-align:left;background:transparent;color:inherit;font-weight:600}
+.city-directory td{font-variant-numeric:tabular-nums}
+.city-directory .city-data-coverage{display:block;color:var(--muted,#455568);font-size:12px}
+.city-directory .city-source{font-size:13px}
+@media (max-width:520px){.city-directory th,.city-directory td{padding:8px 6px;font-size:13px}}
+
+.taxi-network-tile{display:grid;place-items:center;min-height:88px;padding:8px 4px;background:#fff;border:1px solid var(--hair);border-radius:8px}
+.taxi-network-tile img{display:block;width:144px;max-width:100%;height:auto}
+footer.site h2,footer.site .contact-list b,footer.site .contact-list a,footer.site .contact-list span{color:#f4f8ff}
+footer.site .contact-list a{text-decoration:underline}
