@@ -56,13 +56,12 @@ section.block.conversion-contact-page{padding-top:22px}
     <form id="demo-feedback" aria-describedby="demo-feedback-note" autocomplete="off">
       <fieldset id="demo-fields" disabled style="border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
         <legend class="sr-only">Данные тестовой заявки</legend>
-        <label style="display:grid;gap:4px">Фамилия <input id="demo-last" type="text" required maxlength="80"></label>
-        <label style="display:grid;gap:4px">Имя <input id="demo-first" type="text" required maxlength="80"></label>
-        <label style="display:grid;gap:4px">Отчество (если есть) <input id="demo-middle" type="text" maxlength="80"></label>
-        <label style="display:grid;gap:4px">Телефон <input id="demo-phone" type="tel" required maxlength="30" aria-describedby="demo-feedback-note"></label>
-        <label style="display:grid;gap:4px;grid-column:1/-1">Компания <input id="demo-company" type="text" required maxlength="120"></label>
-        <label style="display:grid;gap:4px;grid-column:1/-1">Коротко напишите, с чем помочь
-          <textarea id="demo-message" required rows="4" maxlength="1000" placeholder="Например, хотим сравнить износ двух моделей допущенных шин в городском парке"></textarea>
+        <label style="display:grid;gap:4px"><span style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px">Фамилия <small style="font-size:11px;line-height:1.2;font-weight:700;color:#693100;background:#fff0d6;padding:2px 6px;border-radius:4px">Обязательно</small></span><input id="demo-last" type="text" required maxlength="80"></label>
+        <label style="display:grid;gap:4px"><span style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px">Имя <small style="font-size:11px;line-height:1.2;font-weight:700;color:#693100;background:#fff0d6;padding:2px 6px;border-radius:4px">Обязательно</small></span><input id="demo-first" type="text" required maxlength="80"></label>
+        <label style="display:grid;gap:4px"><span style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px">Отчество <small style="font-size:11px;line-height:1.2;font-weight:700;color:#35455a;background:#e9eef4;padding:2px 6px;border-radius:4px">Необязательно</small></span><input id="demo-middle" type="text" maxlength="80"></label>
+        <label style="display:grid;gap:4px"><span style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px">Телефон <small style="font-size:11px;line-height:1.2;font-weight:700;color:#693100;background:#fff0d6;padding:2px 6px;border-radius:4px">Обязательно</small></span><input id="demo-phone" type="tel" required maxlength="30" aria-describedby="demo-feedback-note"></label>
+        <label style="display:grid;gap:4px;grid-column:1/-1"><span style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px">Компания <small style="font-size:11px;line-height:1.2;font-weight:700;color:#35455a;background:#e9eef4;padding:2px 6px;border-radius:4px">Необязательно</small></span><input id="demo-company" type="text" maxlength="120"></label>
+        <label style="display:grid;gap:4px;grid-column:1/-1"><span style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px">Коротко напишите, с чем помочь <small style="font-size:11px;line-height:1.2;font-weight:700;color:#693100;background:#fff0d6;padding:2px 6px;border-radius:4px">Обязательно</small></span><textarea id="demo-message" required rows="4" maxlength="1000" placeholder="Например, хотим сравнить износ двух моделей допущенных шин в городском парке"></textarea>
         </label>
         <div class="actions conversion-actions" style="grid-column:1/-1">
           <button type="submit" class="btn dark">Отправить тестовую заявку</button>
