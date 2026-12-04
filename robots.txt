@@ -1,0 +1,5 @@
+# Закрытый предпросмотр: индексация запрещена. Доступ к preview закрывается аутентификацией хостинга.
+User-agent: *
+Disallow: /
+
+Sitemap: https://preview.fleetsoyuz.invalid/sitemap.xml

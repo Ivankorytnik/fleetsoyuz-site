@@ -1,0 +1,124 @@
+/* FleetSoyuz: фирменный стиль. Цвета из утверждённого логотипа (BRAND_GUIDELINES.md): тёмно-синий #042C5F, синий #006BF3. */
+:root{--navy:#042C5F;--navy2:#042C5F;--amber:#006BF3;--blue:#006BF3;--tint:#E6F0FE;--ink:#18222f;--muted:#5b6776;--line:#dde3ea;--bg:#f6f8fb;--white:#fff;--ok:#1b7f4b;--r:14px;--w:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px}
+a{color:var(--navy2)}
+img{max-width:100%}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:9}
+header.site{background:#fff;color:var(--navy);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header.site .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;text-decoration:none;flex:0 0 auto}
+.brand img{display:block;height:40px;width:auto;max-width:none}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{color:var(--navy);text-decoration:none;padding:8px 12px;border-radius:8px;display:block}
+nav.main a:hover,nav.main a.active{background:var(--tint);color:var(--navy)}
+details.menu{display:none}
+.hero{background:linear-gradient(135deg,var(--navy) 55%,var(--blue));color:#fff;padding:72px 0}
+.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.15;margin:0 0 16px;max-width:760px}
+.hero p{max-width:680px;color:#e6eefb;font-size:18px}
+.badge{display:inline-block;background:var(--blue);color:#fff;font-weight:700;font-size:12px;border-radius:99px;padding:3px 10px}
+.badge.soft{background:var(--tint);color:var(--navy)}
+.badge.ok{background:#dff3e8;color:var(--ok)}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #9fc0f5}
+.btn.dark{background:var(--navy);color:#fff}
+.btn:disabled{opacity:.6}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+section.block{padding:48px 0}
+h2{font-size:28px;margin:0 0 8px;color:var(--navy)}
+.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;color:var(--navy)}
+.card p{margin:0;color:var(--muted)}
+.card .more{margin-top:auto;font-weight:700}
+.stats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin:0 0 24px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.stat b{display:block;font-size:30px;color:var(--navy)}
+table{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+th{background:var(--tint);color:var(--navy)}
+.table-scroll{overflow-x:auto}
+.demo-banner{background:#fff6e0;border-bottom:1px solid #f0d9a0;color:#5a3e00;font-size:14px;padding:8px 0}
+.alert{background:#fff0f0;border:1px solid #f0b4b4;color:#8a1f1f;border-radius:10px;padding:10px 14px}
+.done{background:#e9f7ef;border:1px solid #b7e2c8;border-radius:var(--r);padding:20px}
+form.demo{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:24px;max-width:640px}
+form.demo p{margin:0 0 14px}
+form.demo label{display:block;font-weight:700;margin-bottom:4px}
+form.demo input[type=text],form.demo textarea{width:100%;padding:10px 12px;border:1px solid #c3ccd8;border-radius:8px;font:inherit}
+.errorlist{list-style:none;margin:4px 0 0;padding:0;color:#8a1f1f;font-size:14px}
+ul.check{padding-left:20px}
+footer.site{background:var(--navy);color:#c9d6ea;padding:32px 0;margin-top:40px;font-size:14px}
+footer.site a{color:#dbe6f3}
+@media (max-width:1000px){
+  nav.main{display:none}
+  details.menu{margin-left:auto}
+  details.menu{display:block;position:relative}
+  details.menu summary{list-style:none;cursor:pointer;padding:8px 12px;border:1px solid var(--navy);border-radius:8px;color:var(--navy)}
+  details.menu ul{position:absolute;right:0;top:44px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(4,44,95,.15);list-style:none;margin:0;padding:8px;border-radius:10px;min-width:200px}
+  details.menu a{color:var(--navy);display:block;padding:10px 12px;text-decoration:none}
+  .brand img{height:34px}
+  .hero{padding:44px 0}
+}
+
+/* M02: аккаунт, кабинеты, расходы */
+.account{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.account a{color:var(--navy);font-weight:700}
+.account form{margin:0}
+.linklike{background:none;border:1px solid var(--navy);color:var(--navy);border-radius:8px;padding:6px 10px;cursor:pointer;font:inherit}
+.messages{padding-top:16px}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:0 0 20px}
+.toolbar label{display:block;font-size:14px;color:var(--muted)}
+.toolbar input,.toolbar select{padding:8px 10px;border:1px solid #c3ccd8;border-radius:8px;font:inherit;background:#fff}
+td.num,th.num{text-align:right;white-space:nowrap}
+.bar-track{background:#eef2f7;border-radius:99px;height:8px;min-width:80px}
+.bar-fill{background:var(--amber);border-radius:99px;height:8px}
+form.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px;max-width:640px}
+form.panel p{margin:0 0 12px}
+form.panel label{display:block;font-weight:700;margin-bottom:4px}
+form.panel input[type=text],form.panel input[type=password]{width:100%;padding:10px 12px;border:1px solid #c3ccd8;border-radius:8px;font:inherit}
+code{background:#eef2f7;padding:1px 5px;border-radius:4px}
+.account-login{border:1px solid var(--amber);border-radius:8px;padding:6px 12px;text-decoration:none}
+/* QA-16: на узком экране скрывается только имя пользователя, кнопка «Вход» остаётся видимой. */
+@media (max-width:520px){.account .account-user{display:none}.brand{font-size:17px}.brand img{height:30px;width:auto}header.site .bar{gap:8px}}
+@media (max-width:360px){.brand{font-size:15px}.account-login,.linklike{padding:6px 8px}details.menu summary{padding:6px 8px}}
+/* QA-03: адаптивность. Проверено на 320, 375, 768, 1024, 1440 px. */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.table-scroll:focus{outline:2px solid var(--blue)}
+details.menu ul{max-width:calc(100vw - 40px);z-index:6}
+input,select,textarea,button{max-width:100%}
+@media (max-width:600px){
+  section.block{padding:32px 0}
+  h2{font-size:24px}
+  th,td{padding:8px 10px;font-size:14px}
+  .stat b{font-size:24px}
+  .hero p{font-size:16px}
+  .actions .btn{flex:1 1 100%;text-align:center}
+}
+@media (min-width:1400px){:root{--w:1240px}}
+
+/* MVP-P04/P06 (Issue #34): один H1 на странице, видимый фокус, ссылки подвала. */
+h1.page-title{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:0 0 8px;color:var(--navy)}
+h2.h3{font-size:19px;margin:24px 0 8px;color:var(--navy)}
+.card h2.h3{margin:0}
+.note{background:#fff6e0;border:1px solid #f0d9a0;border-radius:10px;padding:10px 14px;color:#5a3e00}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hero a:focus-visible,footer.site a:focus-visible{outline-color:#fff}
+.foot-links{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px}
+td{overflow-wrap:anywhere}
+
+/* Project 0: каталог услуг, заявка и CRM */
+td .btn{white-space:nowrap;padding:8px 14px}
+td:first-child{white-space:nowrap}
+nav.toolbar a{padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--white);text-decoration:none;color:var(--navy);font-weight:700}
+nav.toolbar a:hover,nav.toolbar a:focus-visible{border-color:var(--blue)}
+.card h3{font-size:24px}
+form.panel select,form.panel input[type=date],form.panel input[type=number],form.panel textarea,form.panel input[type=email],form.panel input[type=text]{width:100%;padding:10px 12px;border:1px solid #c3ccd8;border-radius:8px;font:inherit;background:#fff}
+form.panel{max-width:720px}
+.grid form.panel{max-width:none}
+.errorlist{color:#8a1f1f}
+.card .btn{align-self:flex-start}
+@media (max-width:600px){td .btn{padding:8px 10px}.card h3{font-size:20px}}
+@media print{header.site,footer.site,.demo-banner,nav.toolbar,.actions,form{display:none}}

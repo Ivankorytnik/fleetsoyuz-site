@@ -1,0 +1,51 @@
+{
+  "artifact": "FleetSoyuz public static MVP",
+  "issue": 34,
+  "mode": "preview",
+  "base_url": "https://preview.fleetsoyuz.invalid",
+  "source": {
+    "commit": "af2b6193bfdd04dd48ade88606264d9406975148",
+    "tree_dirty": false
+  },
+  "pages": [
+    "/",
+    "/products/",
+    "/manufacturers/",
+    "/fleets/",
+    "/research/",
+    "/reports/",
+    "/about/",
+    "/contacts/",
+    "/fleetmedia/",
+    "/products/fleetresearch/",
+    "/products/fleetlab/",
+    "/products/fleetexpert/",
+    "/products/fleetpilot/",
+    "/products/fleetsignal/",
+    "/products/fleetbenchmark/",
+    "/products/fleetai/",
+    "/research/demo-tco-lcv/",
+    "/research/demo-lab-fuel/",
+    "/research/demo-benchmark-km/",
+    "/research/demo-signal-brakes/",
+    "/reports/research-fleet-renewal/",
+    "/reports/benchmark-cost-per-km/",
+    "/reports/lab-fuel-consumption/",
+    "/reports/expert-panel-priorities/",
+    "/reports/pilot-kpi-review/",
+    "/reports/signal-component-warning/",
+    "/reports/ai-proposal-fixture/"
+  ],
+  "assets": [
+    "static/css/fleet.css",
+    "static/brand/logo-640.png",
+    "static/brand/favicon.ico",
+    "static/brand/favicon-32.png",
+    "static/brand/favicon-192.png",
+    "static/brand/favicon-512.png",
+    "static/brand/apple-touch-icon.png"
+  ],
+  "synthetic_products": 7,
+  "synthetic_studies": 4,
+  "all_data_synthetic": true
+}
