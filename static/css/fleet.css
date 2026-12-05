@@ -260,12 +260,12 @@ section.block.founder{padding:30px 0}
   details.menu a{color:var(--navy);display:block;padding:10px 12px;text-decoration:none}
 }
 
-/* Keep the six pinned parks and Avenue Group visible before expanding the gallery. */
+/* Keep the pinned parks visible before expanding the gallery. */
 @media (min-width:360px) and (max-width:759px){
   .taxi-network-top>li:nth-child(n+7):nth-child(-n+8){display:list-item}
   .taxi-network-more>li:nth-child(-n+8){display:none}
 }
 @media (max-width:359px){
-  .taxi-network-top>li:nth-child(n+4):nth-child(-n+7){display:list-item}
-  .taxi-network-more>li:nth-child(-n+7){display:none}
+  .taxi-network-top>li:nth-child(n+4):nth-child(-n+8){display:list-item}
+  .taxi-network-more>li:nth-child(-n+8){display:none}
 }
