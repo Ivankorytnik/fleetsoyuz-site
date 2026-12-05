@@ -10,9 +10,9 @@
   const park = new URLSearchParams(window.location.search).get("park") === "avenue" ? "Avenue Group" : "";
   if (park) {
     const selection = get("demo-park-selection");
-    selection.textContent = "Выбранный автопарк: " + park + ". Запрос на знакомство с руководителем.";
+    selection.textContent = "Выбранный автопарк: " + park + ". Сначала FleetSoyuz оценит выгоду для парка.";
     selection.hidden = false;
-    example[5] = "Хотим обсудить сотрудничество с руководителем парка.";
+    example[5] = "Предлагаем парку пилот: хотим оценить, можно ли снизить расходы на обслуживание.";
   }
   let count = 0;
   get("demo-fill").addEventListener("click", () => {
