@@ -269,3 +269,6 @@ section.block.founder{padding:30px 0}
   .taxi-network-top>li:nth-child(n+4):nth-child(-n+8){display:list-item}
   .taxi-network-more>li:nth-child(-n+8){display:none}
 }
+
+/* Desktop gallery: four rows of six, with no repeats in the expanded grid. */
+@media (min-width:1024px){.taxi-network-more>li:nth-child(-n+24){display:none}}
