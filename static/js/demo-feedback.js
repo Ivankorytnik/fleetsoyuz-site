@@ -7,7 +7,7 @@
   const fields = ids.map(id => get("demo-" + id));
   const labels = ["Фамилия", "Имя", "Отчество", "Телефон", "Компания", "Задача"];
   const example = ["Примеров", "Иван", "Тестович", "000 000 00 00", "Демо Автопарк", "Хотим проверить ресурс комплекта шин на вымышленном городском маршруте."];
-  const park = new URLSearchParams(window.location.search).get("park") === "avenue" ? "Avenue Group" : "";
+  const park = window.fleetParkName?.(new URLSearchParams(window.location.search).get("park")) || "";
   if (park) {
     const selection = get("demo-park-selection");
     selection.textContent = "Выбранный автопарк: " + park + ". Сначала FleetSoyuz оценит выгоду для парка.";

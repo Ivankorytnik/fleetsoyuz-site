@@ -286,3 +286,7 @@ button.park-profile-trigger{width:100%;font:inherit;color:var(--navy);cursor:poi
 .park-profile-close{flex:none;padding:3px 9px;border:1px solid var(--hair);border-radius:7px;background:white;color:#183150;cursor:pointer;font:1.25rem/1.3 system-ui}
 .park-profile-source{font-size:13px;color:#425773}
 .park-profile h4{margin:14px 0 4px}
+
+/* Keep the park name readable on emblem-only tiles without changing the rectangular frame. */
+button.park-profile-trigger:has(>span) img{transform:none}
+.park-profile-trigger span{max-width:100%;text-align:center;overflow-wrap:anywhere}
