@@ -34,7 +34,8 @@
     "/reports/expert-panel-priorities/",
     "/reports/pilot-kpi-review/",
     "/reports/signal-component-warning/",
-    "/reports/ai-proposal-fixture/"
+    "/reports/ai-proposal-fixture/",
+    "/vehicles/"
   ],
   "assets": [
     "static/brand/apple-touch-icon.png",
@@ -45,7 +46,8 @@
     "static/brand/logo-640.png",
     "static/css/fleet.css",
     "static/js/demo-feedback.js",
-    "static/js/park-profile.js"
+    "static/js/park-profile.js",
+    "static/js/vehicles-directory.js"
   ],
   "synthetic_products": 7,
   "synthetic_studies": 4,
