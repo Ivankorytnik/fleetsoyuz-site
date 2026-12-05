@@ -7,6 +7,13 @@
   const fields = ids.map(id => get("demo-" + id));
   const labels = ["Фамилия", "Имя", "Отчество", "Телефон", "Компания", "Задача"];
   const example = ["Примеров", "Иван", "Тестович", "000 000 00 00", "Демо Автопарк", "Хотим проверить ресурс комплекта шин на вымышленном городском маршруте."];
+  const park = new URLSearchParams(window.location.search).get("park") === "avenue" ? "Avenue Group" : "";
+  if (park) {
+    const selection = get("demo-park-selection");
+    selection.textContent = "Выбранный автопарк: " + park + ". Запрос на знакомство с руководителем.";
+    selection.hidden = false;
+    example[5] = "Хотим обсудить сотрудничество с руководителем парка.";
+  }
   let count = 0;
   get("demo-fill").addEventListener("click", () => {
     fields.forEach((f, i) => { f.value = example[i]; f.setCustomValidity(""); });
@@ -23,6 +30,12 @@
     if (!form.reportValidity()) return;
     const dl = get("demo-receipt-details");
     dl.replaceChildren();
+    if (park) {
+      const dt = document.createElement("dt"), dd = document.createElement("dd");
+      dt.textContent = "Выбранный автопарк";
+      dd.textContent = park;
+      dl.append(dt, dd);
+    }
     labels.forEach((label, i) => {
       const dt = document.createElement("dt"), dd = document.createElement("dd");
       dt.textContent = label;

@@ -44,7 +44,8 @@
     "static/brand/favicon.ico",
     "static/brand/logo-640.png",
     "static/css/fleet.css",
-    "static/js/demo-feedback.js"
+    "static/js/demo-feedback.js",
+    "static/js/park-profile.js"
   ],
   "synthetic_products": 7,
   "synthetic_studies": 4,
